@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — S G Studio</title>
+    <meta name="description" content="Политика конфиденциальности и обработки персональных данных S G Studio.">
+    <meta name="robots" content="noindex,follow">
+    <style>
+        :root {
+            --bg: #050505;
+            --text: #f8fafc;
+            --text-muted: #cbd5e1;
+            --text-dim: #94a3b8;
+            --accent: #38bdf8;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+        [data-theme="light"] {
+            --bg: #f8fafc;
+            --text: #0f172a;
+            --text-muted: #334155;
+            --text-dim: #64748b;
+            --accent: #0284c7;
+            --border: rgba(0, 0, 0, 0.1);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 60px 20px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .container { max-width: 760px; margin: 0 auto; }
+        .back { display: inline-block; margin-bottom: 30px; color: var(--accent); text-decoration: none; font-size: 14px; }
+        .back:hover { text-decoration: underline; }
+        h1 { font-size: 28px; margin-bottom: 10px; }
+        .updated { font-size: 13px; color: var(--text-dim); margin-bottom: 30px; }
+        h2 { font-size: 18px; margin: 30px 0 12px; color: var(--text); }
+        p, li { font-size: 15px; color: var(--text-muted); margin-bottom: 12px; }
+        ul { padding-left: 22px; margin-bottom: 12px; }
+        a { color: var(--accent); }
+        hr { border: none; border-top: 1px solid var(--border); margin: 30px 0; }
+        .theme-toggle {
+            position: fixed; top: 20px; right: 20px;
+            width: 44px; height: 44px; border-radius: 50%;
+            background: var(--bg); border: 1px solid var(--border);
+            color: var(--text); font-size: 20px; cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .theme-toggle .icon-sun { display: none; }
+        [data-theme="light"] .theme-toggle .icon-sun { display: block; }
+        [data-theme="light"] .theme-toggle .icon-moon { display: none; }
+        @media (max-width: 768px) {
+            body { padding: 40px 16px; }
+            h1 { font-size: 22px; }
+            .theme-toggle { top: 12px; right: 12px; width: 40px; height: 40px; }
+        }
+    </style>
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
+
+    <div class="container">
+        <a href="index.html" class="back">← На главную</a>
+
+        <h1>Политика конфиденциальности</h1>
+        <p class="updated">Обновлено: 5 декабря 2026 г.</p>
+
+        <p>Настоящая Политика описывает, как S G Studio (далее — «Студия», «мы») собирает, использует и защищает персональные данные пользователей сайта.</p>
+
+        <h2>1. Какие данные мы собираем</h2>
+        <p>При отправке формы отзыва мы получаем:</p>
+        <ul>
+            <li>имя, указанное вами;</li>
+            <li>адрес электронной почты для связи;</li>
+            <li>текст отзыва;</li>
+            <li>дату и время отправки;</li>
+            <li>технические данные, передаваемые браузером (IP-адрес, user-agent) — обрабатываются сервисом Formspree.</li>
+        </ul>
+
+        <h2>2. Зачем мы обрабатываем данные</h2>
+        <ul>
+            <li>для проверки и публикации отзыва на сайте;</li>
+            <li>для связи с вами по поводу отзыва;</li>
+            <li>для защиты от спама и злоупотреблений.</li>
+        </ul>
+        <p>Мы не используем данные для рекламы и не передаём их третьим лицам, кроме сервиса Formspree, который обеспечивает доставку формы на нашу почту.</p>
+
+        <h2>3. Правовые основания</h2>
+        <p>Обработка осуществляется на основании вашего согласия, которое вы даёте, отмечая соответствующий чекбокс перед отправкой формы (ст. 6 Федерального закона № 152-ФЗ «О персональных данных»).</p>
+
+        <h2>4. Срок хранения</h2>
+        <p>Данные хранятся до отзыва согласия либо до удаления отзыва, но не дольше 3 лет с момента отправки.</p>
+
+        <h2>5. Ваши права</h2>
+        <p>Вы вправе:</p>
+        <ul>
+            <li>запросить доступ к своим данным;</li>
+            <li>потребовать их исправления или удаления;</li>
+            <li>отозвать согласие на обработку.</li>
+        </ul>
+        <p>Для этого напишите на <a href="mailto:semen.glazkov.2013@gmail.com">semen.glazkov.2013@gmail.com</a>.</p>
+
+        <h2>6. Файлы cookie и аналитика</h2>
+        <p>Сайт не использует рекламные cookie. Для запоминания выбранной темы (тёмная/светлая) в localStorage сохраняется техническая запись <code>sg-theme</code> — она не содержит персональных данных.</p>
+
+        <h2>7. Безопасность</h2>
+        <p>Передача данных формы осуществляется по защищённому протоколу HTTPS. Доступ к почте, на которую приходят отзывы, имеет только автор студии.</p>
+
+        <h2>8. Изменения</h2>
+        <p>Мы можем обновлять эту Политику. Актуальная версия всегда доступна на этой странице.</p>
+
+        <hr>
+        <p style="font-size: 13px; color: var(--text-dim);">S G Studio · Глазков Семён · <a href="mailto:semen.glazkov.2013@gmail.com">semen.glazkov.2013@gmail.com</a></p>
+    </div>
+
+    <script>
+        (function() {
+            const STORAGE_KEY = 'sg-theme';
+            const root = document.documentElement;
+            const toggle = document.getElementById('themeToggle');
+            let saved = null;
+            try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+            if (saved === 'light' || saved === 'dark') {
+                root.setAttribute('data-theme', saved);
+            } else {
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                root.setAttribute('data-theme', prefersLight ? 'light' : 'dark');
+            }
+            if (toggle) {
+                toggle.addEventListener('click', function() {
+                    const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+                    const next = current === 'light' ? 'dark' : 'light';
+                    root.setAttribute('data-theme', next);
+                    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
