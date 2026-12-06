@@ -31,6 +31,11 @@
     </script>
 
     <style>
+        /* --- ПЛАВНАЯ ПРОКРУТКА --- */
+        html {
+            scroll-behavior: smooth;
+        }
+
         :root {
             --bg: #050505;
             --bg-glow-1: rgba(56, 189, 248, 0.15);
@@ -138,6 +143,7 @@
             *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
             .status-dot { animation: none; }
             .reveal { opacity: 1 !important; transform: none !important; }
+            html { scroll-behavior: auto; }
         }
 
         .reveal {
@@ -289,6 +295,7 @@
         .step-card h3 { font-size: 16px; color: var(--text); margin-bottom: 10px; position: relative; z-index: 1; text-align: center; }
         .step-card p { font-size: 14px; color: var(--text-dim); position: relative; z-index: 1; text-align: center; }
 
+        /* --- СПИСКИ (ПОЧЕМУ Я и НАПРАВЛЕНИЯ) --- */
         .list-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; max-width: 800px; margin: 0 auto; }
         .list-item { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 20px 25px; transition: border-color 0.3s, transform 0.3s; text-align: center; }
         @media (hover: hover) {
@@ -387,7 +394,7 @@
                 </noscript>
             </p>
 
-            <nav class="contacts" aria-label="Контакты">
+            <nav class="contacts" id="contacts-section" aria-label="Контакты">
                 <a href="https://t.me/semxxix" class="btn btn-tg" target="_blank" rel="noopener">Telegram</a>
                 <a href="https://wa.me/79151044380" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
                 <a href="mailto:semen.glazkov.2013@gmail.com" class="btn btn-mail">Email</a>
@@ -411,7 +418,7 @@
                             <li>Кнопки соцсетей и связи</li>
                             <li>Срок: 1–2 дня</li>
                         </ul>
-                        <a href="https://t.me/semxxix" class="btn btn-tg" target="_blank" rel="noopener">Заказать</a>
+                        <a href="#contacts-section" class="btn btn-tg">Заказать</a>
                     </div>
 
                     <!-- Карточка 2 (Выделенная) -->
@@ -427,7 +434,7 @@
                             <li>Базовые анимации</li>
                             <li>Срок: 3–5 дней</li>
                         </ul>
-                        <a href="https://t.me/semxxix" class="btn btn-tg" target="_blank" rel="noopener">Заказать</a>
+                        <a href="#contacts-section" class="btn btn-tg">Заказать</a>
                     </div>
 
                     <!-- Карточка 3 -->
@@ -441,12 +448,11 @@
                             <li>Ускорение загрузки</li>
                             <li>Срок: по объему</li>
                         </ul>
-                        <a href="https://t.me/semxxix" class="btn btn-mail" target="_blank" rel="noopener">Обсудить</a>
+                        <a href="#contacts-section" class="btn btn-mail">Обсудить</a>
                     </div>
 
                 </div>
             </section>
-            <!-- КОНЕЦ СЕКЦИИ ЦЕНЫ -->
 
             <section class="section reveal" aria-labelledby="steps-title">
                 <h2 id="steps-title">Как я работаю</h2>
@@ -470,6 +476,29 @@
                         <div class="step-number" aria-hidden="true">04</div>
                         <h3>Запуск</h3>
                         <p>Выкладываю сайт в интернет, подключаю домен и передаю вам все доступы.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- СЕКЦИЯ ПОЧЕМУ Я -->
+            <section class="section reveal" aria-labelledby="why-me-title">
+                <h2 id="why-me-title">Почему я</h2>
+                <div class="list-grid">
+                    <div class="list-item">
+                        <h3>Быстро отвечаю</h3>
+                        <p>На связи в Telegram и WhatsApp. Отвечаю на сообщения в течение 15–30 минут, а не через сутки.</p>
+                    </div>
+                    <div class="list-item">
+                        <h3>Сайт за 1–3 дня</h3>
+                        <p>Не тяну сроки. Визитку делаю за 1-2 дня, лендинг — за 3-5 дней. Вы получаете сайт точно в срок.</p>
+                    </div>
+                    <div class="list-item">
+                        <h3>Показываю макет</h3>
+                        <p>Рисую дизайн в Figma до того, как написать первую строчку кода. Вы видите, как будет выглядеть сайт.</p>
+                    </div>
+                    <div class="list-item">
+                        <h3>Удобно с телефона</h3>
+                        <p>Сайт будет идеально смотреться на любых экранах: от больших мониторов до смартфонов. Все элементы будут на своих местах.</p>
                     </div>
                 </div>
             </section>
