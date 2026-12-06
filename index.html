@@ -1,1121 +1,1122 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>S G Studio — Глазков Семён | Простые сайты для малого бизнеса</title>
-    <meta name="description" content="S G Studio — простые адаптивные сайты: лендинги, визитки, сайты для малого бизнеса. Дизайн в Figma, чистый код, запуск за 3–7 дней.">
-    <meta property="og:title" content="S G Studio — Глазков Семён">
-    <meta property="og:description" content="Делаю простые и понятные сайты: лендинги, визитки, сайты для малого бизнеса. Открыт для 2 проектов.">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S G Studio — Глазков Семён | Простые сайты для малого бизнеса</title>
+    <meta name="description" content="S G Studio — простые адаптивные сайты: лендинги, визитки, сайты для малого бизнеса. Чистый код, запуск за 3–7 дней.">
+    <meta property="og:title" content="S G Studio — Глазков Семён">
+    <meta property="og:description" content="Делаю простые и понятные сайты: лендинги, визитки, сайты для малого бизнеса. Открыт для 2 проектов.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="preconnect" href="https://formspree.io" crossorigin>
+    <link rel="preconnect" href="https://formspree.io" crossorigin>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "S G Studio",
-      "description": "Простые адаптивные сайты: лендинги, визитки, сайты для малого бизнеса.",
-      "founder": {
-        "@type": "Person",
-        "name": "Глазков Семён",
-        "jobTitle": "Веб-разработчик"
-      },
-      "sameAs": [
-        "https://t.me/semxxix",
-        "https://wa.me/79151044380"
-      ]
-    }
-    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "S G Studio",
+      "description": "Простые адаптивные сайты: лендинги, визитки, сайты для малого бизнеса.",
+      "founder": {
+        "@type": "Person",
+        "name": "Глазков Семён",
+        "jobTitle": "Веб-разработчик"
+      },
+      "sameAs": [
+        "https://t.me/semxxix",
+        "https://wa.me/79151044380"
+      ]
+    }
+    </script>
 
-    <style>
-        :root {
-            --bg: #050505;
-            --bg-glow-1: rgba(56, 189, 248, 0.15);
-            --bg-glow-2: rgba(168, 85, 247, 0.1);
-            --text: #f8fafc;
-            --text-muted: #cbd5e1;
-            --text-dim: #94a3b8;
-            --heading-dim: #38bdf8;
-            --accent: #38bdf8;
-            --accent-hover: #7dd3fc;
-            --success: #10b981;
-            --border: rgba(255, 255, 255, 0.1);
-            --border-soft: rgba(255, 255, 255, 0.05);
-            --card-bg: rgba(255, 255, 255, 0.02);
-            --card-bg-strong: rgba(30, 41, 59, 0.3);
-            --input-bg: rgba(0, 0, 0, 0.5);
-            --input-border: #333;
-        }
+    <style>
+        :root {
+            --bg: #050505;
+            --bg-glow-1: rgba(56, 189, 248, 0.15);
+            --bg-glow-2: rgba(168, 85, 247, 0.1);
+            --text: #f8fafc;
+            --text-muted: #cbd5e1;
+            --text-dim: #94a3b8;
+            --heading-dim: #38bdf8;
+            --accent: #38bdf8;
+            --accent-hover: #7dd3fc;
+            --success: #10b981;
+            --border: rgba(255, 255, 255, 0.1);
+            --border-soft: rgba(255, 255, 255, 0.05);
+            --card-bg: rgba(255, 255, 255, 0.02);
+            --card-bg-strong: rgba(30, 41, 59, 0.3);
+            --input-bg: rgba(0, 0, 0, 0.5);
+            --input-border: #333;
+        }
 
-        [data-theme="light"] {
-            --bg: #f8fafc;
-            --bg-glow-1: rgba(56, 189, 248, 0.25);
-            --bg-glow-2: rgba(168, 85, 247, 0.15);
-            --text: #0f172a;
-            --text-muted: #334155;
-            --text-dim: #64748b;
-            --heading-dim: #0284c7;
-            --accent: #0284c7;
-            --accent-hover: #0369a1;
-            --success: #059669;
-            --border: rgba(0, 0, 0, 0.1);
-            --border-soft: rgba(0, 0, 0, 0.06);
-            --card-bg: rgba(0, 0, 0, 0.02);
-            --card-bg-strong: rgba(241, 245, 249, 0.8);
-            --input-bg: #ffffff;
-            --input-border: #cbd5e1;
-        }
+        [data-theme="light"] {
+            --bg: #f8fafc;
+            --bg-glow-1: rgba(56, 189, 248, 0.25);
+            --bg-glow-2: rgba(168, 85, 247, 0.15);
+            --text: #0f172a;
+            --text-muted: #334155;
+            --text-dim: #64748b;
+            --heading-dim: #0284c7;
+            --accent: #0284c7;
+            --accent-hover: #0369a1;
+            --success: #059669;
+            --border: rgba(0, 0, 0, 0.1);
+            --border-soft: rgba(0, 0, 0, 0.06);
+            --card-bg: rgba(0, 0, 0, 0.02);
+            --card-bg-strong: rgba(241, 245, 249, 0.8);
+            --input-bg: #ffffff;
+            --input-border: #cbd5e1;
+        }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif;
-            background-color: var(--bg);
-            background-image: radial-gradient(circle at 50% 0%, var(--bg-glow-1), transparent 50%),
-                              radial-gradient(circle at 50% 100%, var(--bg-glow-2), transparent 50%);
-            color: var(--text); min-height: 100vh; line-height: 1.6; padding: 60px 20px;
-            position: relative;
-            transition: background-color 0.3s, color 0.3s;
-        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg);
+            background-image: radial-gradient(circle at 50% 0%, var(--bg-glow-1), transparent 50%),
+                              radial-gradient(circle at 50% 100%, var(--bg-glow-2), transparent 50%);
+            color: var(--text); min-height: 100vh; line-height: 1.6; padding: 60px 20px;
+            position: relative;
+            transition: background-color 0.3s, color 0.3s;
+        }
 
-        .container { max-width: 1000px; margin: 0 auto; width: 100%; position: relative; z-index: 1; }
+        .container { max-width: 1000px; margin: 0 auto; width: 100%; position: relative; z-index: 1; }
 
-        .theme-toggle {
-            position: fixed;
-            top: 20px; right: 20px;
-            z-index: 10;
-            width: 44px; height: 44px;
-            border-radius: 50%;
-            background: var(--card-bg-strong);
-            border: 1px solid var(--border);
-            color: var(--text);
-            font-size: 20px;
-            cursor: pointer;
-            display: flex; align-items: center; justify-content: center;
-            transition: transform 0.2s, background 0.2s, border-color 0.2s;
-            backdrop-filter: blur(8px);
-        }
-        .theme-toggle:hover { transform: scale(1.1); border-color: var(--accent); }
-        .theme-toggle:active { transform: scale(0.95); }
-        .theme-toggle .icon-sun { display: none; }
-        [data-theme="light"] .theme-toggle .icon-sun { display: block; }
-        [data-theme="light"] .theme-toggle .icon-moon { display: none; }
+        .theme-toggle {
+            position: fixed;
+            top: 20px; right: 20px;
+            z-index: 10;
+            width: 44px; height: 44px;
+            border-radius: 50%;
+            background: var(--card-bg-strong);
+            border: 1px solid var(--border);
+            color: var(--text);
+            font-size: 20px;
+            cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+            transition: transform 0.2s, background 0.2s, border-color 0.2s;
+            backdrop-filter: blur(8px);
+        }
+        .theme-toggle:hover { transform: scale(1.1); border-color: var(--accent); }
+        .theme-toggle:active { transform: scale(0.95); }
+        .theme-toggle .icon-sun { display: none; }
+        [data-theme="light"] .theme-toggle .icon-sun { display: block; }
+        [data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
-        #bg-canvas {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            z-index: 0;
-            opacity: 0.12;
-            pointer-events: none;
-        }
-        [data-theme="light"] #bg-canvas { opacity: 0.06; }
+        #bg-canvas {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: 0;
+            opacity: 0.12;
+            pointer-events: none;
+        }
+        [data-theme="light"] #bg-canvas { opacity: 0.06; }
 
-        #code-bg {
-            position: fixed;
-            bottom: 20px; right: 20px;
-            width: 420px;
-            max-height: 45vh;
-            z-index: 0;
-            opacity: 0.08;
-            pointer-events: none;
-            font-family: 'Courier New', monospace;
-            font-size: 13px;
-            line-height: 1.6;
-            color: var(--accent);
-            white-space: pre-wrap;
-            overflow: hidden;
-        }
+        #code-bg {
+            position: fixed;
+            bottom: 20px; right: 20px;
+            width: 420px;
+            max-height: 45vh;
+            z-index: 0;
+            opacity: 0.08;
+            pointer-events: none;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            line-height: 1.6;
+            color: var(--accent);
+            white-space: pre-wrap;
+            overflow: hidden;
+        }
 
-        @media (max-width: 768px) {
-            #bg-canvas, #code-bg { display: none; }
-        }
-        @media (prefers-reduced-motion: reduce) {
-            #bg-canvas, #code-bg { display: none; }
-            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-            .status-dot { animation: none; }
-            .reveal { opacity: 1 !important; transform: none !important; }
-        }
+        @media (max-width: 768px) {
+            #bg-canvas, #code-bg { display: none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #bg-canvas, #code-bg { display: none; }
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+            .status-dot { animation: none; }
+            .reveal { opacity: 1 !important; transform: none !important; }
+        }
 
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: opacity 0.6s ease, transform 0.6s ease;
-            will-change: opacity, transform;
-        }
-        .reveal.visible { opacity: 1; transform: none; }
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+            will-change: opacity, transform;
+        }
+        .reveal.visible { opacity: 1; transform: none; }
 
-        .hero { text-align: center; margin-bottom: 60px; display: flex; flex-direction: column; align-items: center; }
-        .my-logo {
-            width: 260px; height: 260px; margin-bottom: 20px;
-            aspect-ratio: 1 / 1; object-fit: cover;
-            border-radius: 16px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-            transition: transform 0.3s ease;
-            background-color: #1e293b;
-        }
-        .my-logo:hover { transform: scale(1.05); }
+        .hero { text-align: center; margin-bottom: 60px; display: flex; flex-direction: column; align-items: center; }
+        .my-logo {
+            width: 260px; height: 260px; margin-bottom: 20px;
+            aspect-ratio: 1 / 1; object-fit: cover;
+            border-radius: 16px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+            background-color: #1e293b;
+        }
+        .my-logo:hover { transform: scale(1.05); }
 
-        .studio-name { font-size: 20px; color: var(--accent); text-transform: uppercase; letter-spacing: 4px; font-weight: 700; margin-bottom: 5px; text-align: center; }
-        h1 { font-size: 32px; font-weight: 600; color: var(--text); margin-bottom: 15px; letter-spacing: 1px; text-align: center; }
+        .studio-name { font-size: 20px; color: var(--accent); text-transform: uppercase; letter-spacing: 4px; font-weight: 700; margin-bottom: 5px; text-align: center; }
+        h1 { font-size: 32px; font-weight: 600; color: var(--text); margin-bottom: 15px; letter-spacing: 1px; text-align: center; }
 
-        .status-badge {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3);
-            color: var(--success); padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: 600;
-            margin-bottom: 25px;
-        }
-        .status-dot { width: 8px; height: 8px; background-color: var(--success); border-radius: 50%; animation: pulse 2s infinite; }
-        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); } 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); } }
+        .status-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3);
+            color: var(--success); padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: 600;
+            margin-bottom: 25px;
+        }
+        .status-dot { width: 8px; height: 8px; background-color: var(--success); border-radius: 50%; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); } 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); } }
 
-        .bio {
-            font-size: 18px; color: var(--text-muted); max-width: 700px; margin-bottom: 25px;
-            min-height: 100px; text-align: center;
-        }
-        .cursor { display: inline-block; width: 2px; height: 18px; background-color: var(--accent); animation: blink 0.8s infinite; vertical-align: middle; margin-left: 2px; }
-        .cursor.done { animation: none; opacity: 0; }
-        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+        .bio {
+            font-size: 18px; color: var(--text-muted); max-width: 700px; margin-bottom: 25px;
+            min-height: 100px; text-align: center;
+        }
+        .cursor { display: inline-block; width: 2px; height: 18px; background-color: var(--accent); animation: blink 0.8s infinite; vertical-align: middle; margin-left: 2px; }
+        .cursor.done { animation: none; opacity: 0; }
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
 
-        .contacts { display: flex; gap: 15px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap; }
+        .contacts { display: flex; gap: 15px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap; }
 
-        .btn {
-            padding: 12px 24px; border-radius: 8px; text-decoration: none;
-            font-weight: 600; font-size: 15px; cursor: pointer; border: none;
-            display: inline-flex; align-items: center; justify-content: center;
-            transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-        }
-        .btn:hover { transform: translateY(-2px); }
-        .btn:active { transform: scale(0.97); }
-        .btn-tg { background: var(--accent); color: #050505; }
-        .btn-tg:hover { background: var(--accent-hover); box-shadow: 0 6px 20px rgba(56, 189, 248, 0.35); }
-        .btn-wa { background: #25D366; color: #050505; }
-        .btn-wa:hover { background: #4ade80; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35); }
-        .btn-mail { background: transparent; color: var(--text); border: 1px solid var(--border); }
-        .btn-mail:hover { border-color: var(--text); background: var(--card-bg); }
+        .btn {
+            padding: 12px 24px; border-radius: 8px; text-decoration: none;
+            font-weight: 600; font-size: 15px; cursor: pointer; border: none;
+            display: inline-flex; align-items: center; justify-content: center;
+            transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn:active { transform: scale(0.97); }
+        .btn-tg { background: var(--accent); color: #050505; }
+        .btn-tg:hover { background: var(--accent-hover); box-shadow: 0 6px 20px rgba(56, 189, 248, 0.35); }
+        .btn-wa { background: #25D366; color: #050505; }
+        .btn-wa:hover { background: #4ade80; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35); }
+        .btn-mail { background: transparent; color: var(--text); border: 1px solid var(--border); }
+        .btn-mail:hover { border-color: var(--text); background: var(--card-bg); }
 
-        .section { width: 100%; margin-bottom: 60px; text-align: center; }
-        h2 {
-            font-size: 18px;
-            text-transform: uppercase;
-            color: var(--heading-dim);
-            margin-bottom: 25px;
-            border-bottom: 2px solid var(--border);
-            padding-bottom: 15px;
-            letter-spacing: 3px;
-            text-align: center;
-            font-weight: 700;
-            text-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
-        }
+        .section { width: 100%; margin-bottom: 60px; text-align: center; }
+        h2 {
+            font-size: 18px;
+            text-transform: uppercase;
+            color: var(--heading-dim);
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 15px;
+            letter-spacing: 3px;
+            text-align: center;
+            font-weight: 700;
+            text-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+        }
 
-        /* --- ЦЕНЫ --- */
-        .pricing-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-            align-items: stretch;
-        }
-        .pricing-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border-soft);
-            border-radius: 16px;
-            padding: 30px 20px;
-            text-align: center;
-            transition: transform 0.3s, border-color 0.3s;
-            display: flex;
-            flex-direction: column;
-            position: relative;
-        }
-        .pricing-card:hover {
-            transform: translateY(-5px);
-            border-color: rgba(56, 189, 248, 0.4);
-        }
-        .pricing-card h3 {
-            font-size: 20px;
-            color: var(--text);
-            margin-bottom: 10px;
-        }
-        .price {
-            font-size: 32px;
-            font-weight: 800;
-            color: var(--accent);
-            margin-bottom: 5px;
-        }
-        .price-desc {
-            font-size: 13px;
-            color: var(--text-dim);
-            margin-bottom: 20px;
-            min-height: 40px;
-        }
-        .price-features {
-            list-style: none;
-            text-align: left;
-            margin-bottom: 25px;
-            flex-grow: 1;
-        }
-        .price-features li {
-            font-size: 14px;
-            color: var(--text-muted);
-            margin-bottom: 10px;
-            padding-left: 20px;
-            position: relative;
-        }
-        .price-features li::before {
-            content: '✓';
-            color: var(--success);
-            position: absolute;
-            left: 0;
-            font-weight: bold;
-        }
-        .pricing-card .btn {
-            width: 100%;
-        }
-        .pricing-card.popular {
-            border-color: var(--accent);
-            background: rgba(56, 189, 248, 0.05);
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
-        }
-        .popular-badge {
-            position: absolute;
-            top: -12px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--accent);
-            color: #050505;
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 12px;
-            border-radius: 20px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            white-space: nowrap;
-        }
+        /* --- ЦЕНЫ --- */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+            align-items: stretch;
+        }
+        .pricing-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-soft);
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+        .pricing-card h3 {
+            font-size: 20px;
+            color: var(--text);
+            margin-bottom: 10px;
+        }
+        .price {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+        .price-desc {
+            font-size: 13px;
+            color: var(--text-dim);
+            margin-bottom: 20px;
+            min-height: 40px;
+        }
+        .price-features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+        .price-features li {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .price-features li::before {
+            content: '✓';
+            color: var(--success);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        .pricing-card .btn {
+            width: 100%;
+        }
+        .pricing-card.popular {
+            border-color: var(--accent);
+            background: rgba(56, 189, 248, 0.05);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
+        }
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent);
+            color: #050505;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
 
-        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; justify-content: center; }
-        .step-card { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 25px; position: relative; transition: border-color 0.3s, transform 0.3s; text-align: center; }
-        .step-card:hover { border-color: rgba(56, 189, 248, 0.3); transform: translateY(-5px); }
-        .step-number { font-size: 36px; font-weight: 800; color: rgba(56, 189, 248, 0.2); position: absolute; top: 10px; right: 20px; }
-        .step-card h3 { font-size: 16px; color: var(--text); margin-bottom: 10px; position: relative; z-index: 1; text-align: center; }
-        .step-card p { font-size: 14px; color: var(--text-dim); position: relative; z-index: 1; text-align: center; }
+        .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; justify-content: center; }
+        .step-card { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 25px; position: relative; transition: border-color 0.3s, transform 0.3s; text-align: center; }
+        .step-card:hover { border-color: rgba(56, 189, 248, 0.3); transform: translateY(-5px); }
+        .step-number { font-size: 36px; font-weight: 800; color: rgba(56, 189, 248, 0.2); position: absolute; top: 10px; right: 20px; }
+        .step-card h3 { font-size: 16px; color: var(--text); margin-bottom: 10px; position: relative; z-index: 1; text-align: center; }
+        .step-card p { font-size: 14px; color: var(--text-dim); position: relative; z-index: 1; text-align: center; }
 
-        /* --- ПОЧЕМУ Я (СПИСОК) --- */
-        .why-me-list {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .why-me-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 20px;
-            background: var(--card-bg);
-            border: 1px solid var(--border-soft);
-            border-radius: 12px;
-            padding: 20px 25px;
-            text-align: left;
-            transition: transform 0.3s, border-color 0.3s;
-        }
-        .why-me-item:hover {
-            transform: translateX(10px);
-            border-color: var(--accent);
-        }
-        .why-me-icon {
-            font-size: 28px;
-            flex-shrink: 0;
-            line-height: 1;
-            margin-top: 2px;
-        }
-        .why-me-text h3 {
-            font-size: 18px;
-            color: var(--text);
-            margin-bottom: 6px;
-        }
-        .why-me-text p {
-            font-size: 15px;
-            color: var(--text-dim);
-            line-height: 1.5;
-        }
+        /* --- ПОЧЕМУ Я (СПИСОК) --- */
+        .why-me-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .why-me-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            padding: 20px 25px;
+            text-align: left;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .why-me-item:hover {
+            transform: translateX(10px);
+            border-color: var(--accent);
+        }
+        .why-me-icon {
+            font-size: 28px;
+            flex-shrink: 0;
+            line-height: 1;
+            margin-top: 2px;
+        }
+        .why-me-text h3 {
+            font-size: 18px;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+        .why-me-text p {
+            font-size: 15px;
+            color: var(--text-dim);
+            line-height: 1.5;
+        }
 
-        /* --- FAQ --- */
-        .faq-list {
-            max-width: 800px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .faq-item {
-            background: var(--card-bg);
-            border: 1px solid var(--border-soft);
-            border-radius: 12px;
-            overflow: hidden;
-            transition: border-color 0.3s;
-        }
-        .faq-item[open] {
-            border-color: var(--accent);
-            background: rgba(56, 189, 248, 0.03);
-        }
-        .faq-item summary {
-            padding: 20px 25px;
-            font-size: 16px;
-            font-weight: 600;
-            color: var(--text);
-            cursor: pointer;
-            list-style: none;
-            position: relative;
-            transition: color 0.3s;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .faq-item summary:hover {
-            color: var(--accent);
-        }
-        .faq-item summary::-webkit-details-marker {
-            display: none;
-        }
-        .faq-item summary::after {
-            content: '+';
-            font-size: 24px;
-            font-weight: 300;
-            color: var(--accent);
-            transition: transform 0.3s ease;
-        }
-        .faq-item[open] summary::after {
-            transform: rotate(45deg);
-        }
-        .faq-answer {
-            padding: 0 25px 20px 25px;
-            color: var(--text-dim);
-            font-size: 15px;
-            line-height: 1.6;
-            border-top: 1px solid transparent;
-        }
+        /* --- FAQ --- */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border-soft);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: border-color 0.3s;
+        }
+        .faq-item[open] {
+            border-color: var(--accent);
+            background: rgba(56, 189, 248, 0.03);
+        }
+        .faq-item summary {
+            padding: 20px 25px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text);
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+            transition: color 0.3s;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-item summary:hover {
+            color: var(--accent);
+        }
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-item summary::after {
+            content: '+';
+            font-size: 24px;
+            font-weight: 300;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+        .faq-item[open] summary::after {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            padding: 0 25px 20px 25px;
+            color: var(--text-dim);
+            font-size: 15px;
+            line-height: 1.6;
+            border-top: 1px solid transparent;
+        }
 
-        /* --- СПИСКИ НАПРАВЛЕНИЙ --- */
-        .list-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; max-width: 800px; margin: 0 auto; }
-        .list-item { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 20px 25px; transition: border-color 0.3s, transform 0.3s; text-align: center; }
-        @media (hover: hover) {
-            .list-item:hover { border-color: rgba(56, 189, 248, 0.3); transform: translateX(5px); }
-        }
-        .list-item h3 { font-size: 18px; color: var(--text); margin-bottom: 8px; display: flex; align-items: center; justify-content: center; gap: 10px; }
-        .list-item h3::before { content: '✓'; color: var(--success); font-weight: bold; }
-        .list-item p { font-size: 14px; color: var(--text-dim); }
+        /* --- СПИСКИ НАПРАВЛЕНИЙ --- */
+        .list-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; max-width: 800px; margin: 0 auto; }
+        .list-item { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 20px 25px; transition: border-color 0.3s, transform 0.3s; text-align: center; }
+        @media (hover: hover) {
+            .list-item:hover { border-color: rgba(56, 189, 248, 0.3); transform: translateX(5px); }
+        }
+        .list-item h3 { font-size: 18px; color: var(--text); margin-bottom: 8px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+        .list-item h3::before { content: '✓'; color: var(--success); font-weight: bold; }
+        .list-item p { font-size: 14px; color: var(--text-dim); }
 
-        .tech-list { display: flex; flex-wrap: wrap; gap: 15px; width: 100%; list-style: none; justify-content: center; }
-        .tech-item { background: var(--card-bg); border: 1px solid var(--border); padding: 12px 24px; border-radius: 8px; font-size: 15px; color: var(--text); }
-        .tech-item::before { content: '■'; color: var(--accent); font-size: 10px; margin-right: 10px; }
+        .tech-list { display: flex; flex-wrap: wrap; gap: 15px; width: 100%; list-style: none; justify-content: center; }
+        .tech-item { background: var(--card-bg); border: 1px solid var(--border); padding: 12px 24px; border-radius: 8px; font-size: 15px; color: var(--text); }
+        .tech-item::before { content: '■'; color: var(--accent); font-size: 10px; margin-right: 10px; }
 
-        .reviews-section { width: 100%; margin-bottom: 50px; background: var(--card-bg-strong); padding: 30px; border-radius: 16px; border: 1px solid var(--border); text-align: center; }
-        .reviews-section[hidden] { display: none; }
-        .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px; text-align: left; }
-        .review-card { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 25px; }
-        .review-stars { color: #fbbf24; font-size: 16px; margin-bottom: 10px; letter-spacing: 2px; }
-        .review-text { font-size: 15px; color: var(--text-muted); font-style: italic; margin-bottom: 20px; }
-        .review-author { display: flex; align-items: center; gap: 12px; }
-        .review-avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), #a855f7); display: flex; align-items: center; justify-content: center; font-weight: bold; color: #050505; flex-shrink: 0; }
-        .review-info h4 { font-size: 15px; color: var(--text); }
-        .review-info p { font-size: 12px; color: var(--text-dim); }
-        .reviews-empty { color: var(--text-dim); font-size: 15px; padding: 20px; text-align: center; }
-        .reviews-loading { color: var(--heading-dim); font-size: 14px; padding: 20px; text-align: center; }
+        .reviews-section { width: 100%; margin-bottom: 50px; background: var(--card-bg-strong); padding: 30px; border-radius: 16px; border: 1px solid var(--border); text-align: center; }
+        .reviews-section[hidden] { display: none; }
+        .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px; text-align: left; }
+        .review-card { background: var(--card-bg); border: 1px solid var(--border-soft); border-radius: 12px; padding: 25px; }
+        .review-stars { color: #fbbf24; font-size: 16px; margin-bottom: 10px; letter-spacing: 2px; }
+        .review-text { font-size: 15px; color: var(--text-muted); font-style: italic; margin-bottom: 20px; }
+        .review-author { display: flex; align-items: center; gap: 12px; }
+        .review-avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), #a855f7); display: flex; align-items: center; justify-content: center; font-weight: bold; color: #050505; flex-shrink: 0; }
+        .review-info h4 { font-size: 15px; color: var(--text); }
+        .review-info p { font-size: 12px; color: var(--text-dim); }
+        .reviews-empty { color: var(--text-dim); font-size: 15px; padding: 20px; text-align: center; }
+        .reviews-loading { color: var(--heading-dim); font-size: 14px; padding: 20px; text-align: center; }
 
-        .review-form-container { border-top: 1px solid var(--border); padding-top: 30px; text-align: left; }
-        .review-form { display: flex; flex-direction: column; gap: 15px; }
-        .review-form input[type="text"],
-        .review-form input[type="email"],
-        .review-form textarea {
-            width: 100%; padding: 15px; background: var(--input-bg);
-            border: 1px solid var(--input-border); border-radius: 8px; color: var(--text);
-            font-size: 15px; outline: none; font-family: inherit;
-            transition: border-color 0.2s;
-        }
-        .review-form input:focus, .review-form textarea:focus { border-color: var(--accent); }
-        .review-form textarea { resize: vertical; min-height: 100px; }
+        .review-form-container { border-top: 1px solid var(--border); padding-top: 30px; text-align: left; }
+        .review-form { display: flex; flex-direction: column; gap: 15px; }
+        .review-form input[type="text"],
+        .review-form input[type="email"],
+        .review-form textarea {
+            width: 100%; padding: 15px; background: var(--input-bg);
+            border: 1px solid var(--input-border); border-radius: 8px; color: var(--text);
+            font-size: 15px; outline: none; font-family: inherit;
+            transition: border-color 0.2s;
+        }
+        .review-form input:focus, .review-form textarea:focus { border-color: var(--accent); }
+        .review-form textarea { resize: vertical; min-height: 100px; }
 
-        .consent-row { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--text-dim); }
-        .consent-row input[type="checkbox"] { margin-top: 3px; flex-shrink: 0; width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
-        .consent-row label { cursor: pointer; }
-        .consent-row a { color: var(--accent); text-decoration: underline; }
+        .consent-row { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; color: var(--text-dim); }
+        .consent-row input[type="checkbox"] { margin-top: 3px; flex-shrink: 0; width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+        .consent-row label { cursor: pointer; }
+        .consent-row a { color: var(--accent); text-decoration: underline; }
 
-        .btn-submit-review { background: rgba(56, 189, 248, 0.2); color: var(--accent); padding: 15px; border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer; transition: background 0.2s, transform 0.15s; }
-        .btn-submit-review:hover:not(:disabled) { background: rgba(56, 189, 248, 0.3); transform: translateY(-2px); }
-        .btn-submit-review:active:not(:disabled) { transform: scale(0.98); }
-        .btn-submit-review:disabled { opacity: 0.5; cursor: not-allowed; }
+        .btn-submit-review { background: rgba(56, 189, 248, 0.2); color: var(--accent); padding: 15px; border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer; transition: background 0.2s, transform 0.15s; }
+        .btn-submit-review:hover:not(:disabled) { background: rgba(56, 189, 248, 0.3); transform: translateY(-2px); }
+        .btn-submit-review:active:not(:disabled) { transform: scale(0.98); }
+        .btn-submit-review:disabled { opacity: 0.5; cursor: not-allowed; }
 
-        .show-reviews-btn { display: block; margin: 0 auto 30px; background: transparent; color: var(--heading-dim); border: 1px solid var(--border); padding: 12px 30px; font-size: 14px; }
-        .show-reviews-btn:hover { color: var(--text); border-color: var(--text); }
+        .show-reviews-btn { display: block; margin: 0 auto 30px; background: transparent; color: var(--heading-dim); border: 1px solid var(--border); padding: 12px 30px; font-size: 14px; }
+        .show-reviews-btn:hover { color: var(--text); border-color: var(--text); }
 
-        .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+        .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 
-        .form-msg { display: none; padding: 15px; border-radius: 8px; margin-bottom: 15px; text-align: center; font-size: 14px; }
-        .form-msg.success { background: rgba(46, 204, 113, 0.1); border: 1px solid #2ecc71; color: #2ecc71; }
-        .form-msg.error { background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; color: #ef4444; }
+        .form-msg { display: none; padding: 15px; border-radius: 8px; margin-bottom: 15px; text-align: center; font-size: 14px; }
+        .form-msg.success { background: rgba(46, 204, 113, 0.1); border: 1px solid #2ecc71; color: #2ecc71; }
+        .form-msg.error { background: rgba(239, 68, 68, 0.1); border: 1px solid #ef4444; color: #ef4444; }
 
-        @media (max-width: 768px) {
-            .my-logo { width: 200px; height: 200px; }
-            h1 { font-size: 24px; }
-            .list-grid { grid-template-columns: 1fr; }
-            .contacts { flex-direction: column; align-items: center; }
-            .contacts .btn { width: 100%; max-width: 300px; text-align: center; }
-            .reviews-section { padding: 20px; }
-            .theme-toggle { top: 12px; right: 12px; width: 40px; height: 40px; }
-            .why-me-item { flex-direction: column; gap: 10px; }
-        }
-    </style>
+        @media (max-width: 768px) {
+            .my-logo { width: 200px; height: 200px; }
+            h1 { font-size: 24px; }
+            .list-grid { grid-template-columns: 1fr; }
+            .contacts { flex-direction: column; align-items: center; }
+            .contacts .btn { width: 100%; max-width: 300px; text-align: center; }
+            .reviews-section { padding: 20px; }
+            .theme-toggle { top: 12px; right: 12px; width: 40px; height: 40px; }
+            .why-me-item { flex-direction: column; gap: 10px; }
+        }
+    </style>
 </head>
 <body>
 
-    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Сменить тему">
-        <span class="icon-moon" aria-hidden="true">🌙</span>
-        <span class="icon-sun" aria-hidden="true">☀️</span>
-    </button>
-
-    <canvas id="bg-canvas" aria-hidden="true"></canvas>
-    <div id="code-bg" aria-hidden="true"></div>
-
-    <div class="container">
-
-        <header class="hero reveal">
-            <img src="logo.jpg" alt="Логотип S G Studio" class="my-logo" width="260" height="260" loading="eager" decoding="async">
-            <div class="studio-name">S G STUDIO</div>
-            <h1>Глазков Семён — сайты для малого бизнеса и экспертов</h1>
-
-            <div class="status-badge" id="statusBadge">
-                <div class="status-dot" aria-hidden="true"></div>
-                <span id="statusText">Свободен для 2 проектов</span>
-            </div>
-
-            <p class="bio">
-                <span id="typewriter" aria-live="polite"></span><span class="cursor" id="cursor" aria-hidden="true"></span>
-                <noscript>
-                    <span style="color:var(--text-muted);">Делаю простые и понятные сайты: лендинги, визитки, сайты для малого бизнеса. Дизайн в Figma, аккуратный код, запуск за несколько дней. Открыт к сотрудничеству.</span>
-                </noscript>
-            </p>
-
-            <nav class="contacts" id="contacts-section" aria-label="Контакты">
-                <a href="https://t.me/semxxix" class="btn btn-tg" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://wa.me/79151044380" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
-                <a href="mailto:semen.glazkov.2013@gmail.com" class="btn btn-mail">Email</a>
-            </nav>
-        </header>
-
-        <main>
-            <!-- СЕКЦИЯ ЦЕНЫ -->
-            <section class="section reveal" aria-labelledby="pricing-title">
-                <h2 id="pricing-title">Услуги и цены</h2>
-                <div class="pricing-grid">
-                   
-                    <!-- Карточка 1 -->
-                    <div class="pricing-card">
-                        <h3>Сайт-визитка</h3>
-                        <div class="price">от 2 500 ₽</div>
-                        <p class="price-desc">Идеально для экспертов и фрилансеров</p>
-                        <ul class="price-features">
-                            <li>1 страница (одноэкранник)</li>
-                            <li>Адаптив под телефоны</li>
-                            <li>Кнопки соцсетей и связи</li>
-                            <li>Срок: 1–2 дня</li>
-                        </ul>
-                        <a href="https://wa.me/79151044380?text=Здравствуйте!%20Хочу%20заказать%20Сайт-визитку" class="btn btn-wa" target="_blank" rel="noopener">Заказать</a>
-                    </div>
-
-                    <!-- Карточка 2 (Выделенная) -->
-                    <div class="pricing-card popular">
-                        <div class="popular-badge">Хит продаж</div>
-                        <h3>Лендинг</h3>
-                        <div class="price">от 3 000 ₽</div>
-                        <p class="price-desc">Для продажи услуг или товаров</p>
-                        <ul class="price-features">
-                            <li>5–6 логических блоков</li>
-                            <li>Уникальный дизайн в Figma</li>
-                            <li>Форма сбора заявок</li>
-                            <li>Базовые анимации</li>
-                            <li>Срок: 3–5 дней</li>
-                        </ul>
-                        <a href="https://wa.me/79151044380?text=Здравствуйте!%20Хочу%20заказать%20Лендинг" class="btn btn-wa" target="_blank" rel="noopener">Заказать</a>
-                    </div>
-
-                    <!-- Карточка 3 -->
-                    <div class="pricing-card">
-                        <h3>Доработка</h3>
-                        <div class="price">от 1 000 ₽</div>
-                        <p class="price-desc">Верстка по вашему макету</p>
-                        <ul class="price-features">
-                            <li>Верстка из Figma/PSD</li>
-                            <li>Исправление ошибок</li>
-                            <li>Ускорение загрузки</li>
-                            <li>Срок: по объему</li>
-                        </ul>
-                        <a href="https://wa.me/79151044380?text=Здравствуйте!%20Нужна%20доработка%20сайта" class="btn btn-wa" target="_blank" rel="noopener">Обсудить</a>
-                    </div>
-
-                </div>
-            </section>
-
-            <section class="section reveal" aria-labelledby="steps-title">
-                <h2 id="steps-title">Как я работаю</h2>
-                <div class="steps-grid">
-                    <div class="step-card">
-                        <div class="step-number" aria-hidden="true">01</div>
-                        <h3>Обсуждение</h3>
-                        <p>Слушаю ваши идеи, анализирую конкурентов и формирую техническое задание.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-number" aria-hidden="true">02</div>
-                        <h3>Макет</h3>
-                        <p>Рисую дизайн в Figma. Вы видите, как будет выглядеть сайт, еще до начала кодинга.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-number" aria-hidden="true">03</div>
-                        <h3>Разработка</h3>
-                        <p>Пишу аккуратный код и адаптирую сайт под мобильные устройства.</p>
-                    </div>
-                    <div class="step-card">
-                        <div class="step-number" aria-hidden="true">04</div>
-                        <h3>Запуск</h3>
-                        <p>Выкладываю сайт в интернет, подключаю домен и передаю вам все доступы.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- СЕКЦИЯ ПОЧЕМУ Я -->
-            <section class="section reveal" aria-labelledby="why-me-title">
-                <h2 id="why-me-title">Почему я</h2>
-                <div class="why-me-list">
-                    <div class="why-me-item">
-                        <div class="why-me-icon">⚡</div>
-                        <div class="why-me-text">
-                            <h3>Быстро отвечаю</h3>
-                            <p>На связи в Telegram и WhatsApp. Отвечаю на сообщения в течение 15–30 минут, а не через сутки.</p>
-                        </div>
-                    </div>
-                    <div class="why-me-item">
-                        <div class="why-me-icon">🚀</div>
-                        <div class="why-me-text">
-                            <h3>Сайт за 1–3 дня</h3>
-                            <p>Не тяну сроки. Визитку делаю за 1-2 дня, лендинг — за 3-5 дней. Вы получаете сайт точно в срок.</p>
-                        </div>
-                    </div>
-                    <div class="why-me-item">
-                        <div class="why-me-icon">🎨</div>
-                        <div class="why-me-text">
-                            <h3>Показываю макет</h3>
-                            <p>Рисую дизайн в Figma до того, как написать первую строчку кода. Вы видите, как будет выглядеть сайт.</p>
-                        </div>
-                    </div>
-                    <div class="why-me-item">
-                        <div class="why-me-icon">📱</div>
-                        <div class="why-me-text">
-                            <h3>Удобно с телефона</h3>
-                            <p>Сайт будет идеально смотреться на любых экранах: от больших мониторов до смартфонов. Все элементы будут на своих местах.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- СЕКЦИЯ FAQ -->
-            <section class="section reveal" aria-labelledby="faq-title">
-                <h2 id="faq-title">Частые вопросы</h2>
-                <div class="faq-list">
-                   
-                    <details class="faq-item">
-                        <summary>Что нужно, чтобы начать работу?</summary>
-                        <div class="faq-answer">
-                            <p>Всё очень просто. Вам нужно написать мне в Telegram или WhatsApp и описать вашу задачу. Если есть примеры сайтов, которые вам нравятся — покажите их. Этого достаточно, чтобы я приступил к работе.</p>
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>Сколько времени занимает разработка?</summary>
-                        <div class="faq-answer">
-                            <p>Сайт-визитка делается за 1–2 дня. Лендинг — за 3–5 дней (в зависимости от сложности). Точные сроки я называю после обсуждения задачи.</p>
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>Как проходит оплата?</summary>
-                        <div class="faq-answer">
-                            <p>Стандартная схема: 50% предоплата для старта работы, и 50% после того, как вы посмотрите и одобрите готовый результат. Никаких скрытых платежей.</p>
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>А если мне не понравится дизайн?</summary>
-                        <div class="faq-answer">
-                            <p>Перед написанием кода я рисую макет в Figma. Мы с вами его обсуждаем, и я вношу правки до тех пор, пока он вам полностью не понравится. Только после этого начинается разработка.</p>
-                        </div>
-                    </details>
-
-                    <details class="faq-item">
-                        <summary>Вы делаете сайты с нуля?</summary>
-                        <div class="faq-answer">
-                            <p>Да, я пишу весь код вручную (HTML, CSS, JavaScript). Это значит, что сайт будет легким, быстрым и без «мусора» от конструкторов.</p>
-                        </div>
-                    </details>
-
-                </div>
-            </section>
-
-            <section class="section reveal" aria-labelledby="directions-title">
-                <h2 id="directions-title">Направления разработки</h2>
-                <div class="list-grid">
-                    <div class="list-item"><h3>Лендинги</h3><p>Одностраничные сайты для продажи услуг.</p></div>
-                    <div class="list-item"><h3>Сайты-визитки</h3><p>Красивые презентации для экспертов.</p></div>
-                    <div class="list-item"><h3>Сайты для малого бизнеса</h3><p>Недорого и без лишнего.</p></div>
-                    <div class="list-item"><h3>UI/UX Дизайн</h3><p>Прототипы и макеты в Figma.</p></div>
-                </div>
-            </section>
-
-            <section class="section reveal" aria-labelledby="stack-title">
-                <h2 id="stack-title">Стек</h2>
-                <ul class="tech-list">
-                    <li class="tech-item">HTML5</li>
-                    <li class="tech-item">CSS3</li>
-                    <li class="tech-item">JavaScript</li>
-                    <li class="tech-item">Figma</li>
-                    <li class="tech-item">Git</li>
-                </ul>
-            </section>
-
-            <section class="section reveal" aria-labelledby="reviews-toggle-title">
-                <h2 id="reviews-toggle-title" style="position:absolute;left:-9999px;">Отзывы клиентов</h2>
-                <button id="toggleReviewsBtn" class="btn show-reviews-btn"
-                        aria-expanded="false" aria-controls="reviewsSection">
-                    Показать отзывы клиентов
-                </button>
-            </section>
-
-            <section id="reviewsSection" class="reviews-section reveal" aria-labelledby="reviews-title" hidden>
-                <h2 id="reviews-title">Отзывы</h2>
-
-                <div id="reviewsGrid" class="reviews-grid" aria-live="polite">
-                    <div class="reviews-loading">Загрузка отзывов…</div>
-                </div>
-
-                <div class="review-form-container">
-                    <h3 style="font-size: 20px; color: var(--text); margin-bottom: 15px; text-align: center;">Оставить отзыв</h3>
-                    <p style="color: var(--text-dim); font-size: 14px; margin-bottom: 15px; text-align: center;">
-                        Отзыв уйдёт мне на почту. После проверки я опубликую его на сайте в течение 1–2 дней.
-                    </p>
-
-                    <div id="reviewMsg" class="form-msg" role="status" aria-live="polite"></div>
-
-                    <form class="review-form" id="reviewForm" action="https://formspree.io/f/xppraewg" method="POST" novalidate>
-                        <label for="reviewName" style="position:absolute;left:-9999px;">Ваше имя</label>
-                        <input type="text" id="reviewName" name="name" placeholder="Ваше имя" required minlength="2" maxlength="50" autocomplete="name">
-
-                        <label for="reviewEmail" style="position:absolute;left:-9999px;">Email для связи</label>
-                        <input type="email" id="reviewEmail" name="email" placeholder="Email для связи (не публикуется)" required maxlength="100" autocomplete="email">
-
-                        <label for="reviewMessage" style="position:absolute;left:-9999px;">Текст отзыва</label>
-                        <textarea id="reviewMessage" name="message" placeholder="Текст вашего отзыва (до 500 символов)..." required minlength="10" maxlength="500"></textarea>
-
-                        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
-                        <input type="hidden" name="_subject" value="Новый отзыв с визитки!">
-                        <input type="hidden" name="sent_at" id="sentAtField" value="">
-
-                        <div class="consent-row">
-                            <input type="checkbox" id="reviewConsent" name="consent" value="yes" required>
-                            <label for="reviewConsent">
-                                Согласен на обработку персональных данных для публикации отзыва.
-                                <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a>
-                            </label>
-                        </div>
-
-                        <button type="submit" class="btn-submit-review" id="reviewSubmitBtn" disabled>Отправить отзыв</button>
-                    </form>
-                </div>
-            </section>
-        </main>
-
-    </div>
-
-    <script>
-        (function() {
-            const STORAGE_KEY = 'sg-theme';
-            const root = document.documentElement;
-            const toggle = document.getElementById('themeToggle');
-
-            function applyTheme(theme) {
-                root.setAttribute('data-theme', theme);
-                if (toggle) toggle.setAttribute('aria-pressed', String(theme === 'light'));
-            }
-
-            let saved = null;
-            try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
-
-            if (saved === 'light' || saved === 'dark') {
-                applyTheme(saved);
-            } else {
-                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-                applyTheme(prefersLight ? 'light' : 'dark');
-            }
-
-            if (toggle) {
-                toggle.addEventListener('click', function() {
-                    const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-                    const next = current === 'light' ? 'dark' : 'light';
-                    applyTheme(next);
-                    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
-                });
-            }
-        })();
-
-        (function() {
-            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            const elements = document.querySelectorAll('.reveal');
-
-            if (reduceMotion || !('IntersectionObserver' in window)) {
-                elements.forEach(el => el.classList.add('visible'));
-                return;
-            }
-
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-
-            elements.forEach(el => observer.observe(el));
-        })();
-
-        (function() {
-            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            const isMobile = window.matchMedia('(max-width: 768px)').matches;
-            if (reduceMotion || isMobile) return;
-
-            const canvas = document.getElementById('bg-canvas');
-            if (canvas) {
-                const ctx = canvas.getContext('2d');
-                let w, h, columns, drops;
-                const chars = '01{}<>/;=()[]const let function return if else'.split('');
-                const fontSize = 16;
-                let rafId = null;
-                let running = true;
-                let lastTime = 0;
-                const frameInterval = 60;
-
-                function resize() {
-                    w = canvas.width = window.innerWidth;
-                    h = canvas.height = window.innerHeight;
-                    columns = Math.floor(w / fontSize);
-                    drops = Array(columns).fill(1);
-                }
-                resize();
-                window.addEventListener('resize', resize);
-
-                function draw() {
-                    if (!running) return;
-                    const now = performance.now();
-                    if (now - lastTime >= frameInterval) {
-                        lastTime = now;
-                        ctx.fillStyle = 'rgba(5, 5, 5, 0.08)';
-                        ctx.fillRect(0, 0, w, h);
-                        ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#38bdf8';
-                        ctx.font = fontSize + 'px monospace';
-
-                        for (let i = 0; i < drops.length; i++) {
-                            const char = chars[Math.floor(Math.random() * chars.length)];
-                            ctx.fillText(char, i * fontSize, drops[i] * fontSize);
-                            if (drops[i] * fontSize > h && Math.random() > 0.975) {
-                                drops[i] = 0;
-                            }
-                            drops[i]++;
-                        }
-                    }
-                    rafId = requestAnimationFrame(draw);
-                }
-                rafId = requestAnimationFrame(draw);
-
-                document.addEventListener('visibilitychange', function() {
-                    if (document.hidden) {
-                        running = false;
-                        if (rafId) cancelAnimationFrame(rafId);
-                    } else {
-                        running = true;
-                        lastTime = 0;
-                        rafId = requestAnimationFrame(draw);
-                    }
-                });
-            }
-
-            const el = document.getElementById('code-bg');
-            if (!el) return;
-
-            const lines = [
-                'const studio = "S G Studio";',
-                'function makeSite(client) {',
-                '  const design = figma.create(client.idea);',
-                '  const code = html + css + js;',
-                '  return launch(design, code);',
-                '}',
-                '',
-                '// лендинг за 3 дня',
-                'app.get("/", (req, res) => {',
-                '  res.render("index", { title: "S G" });',
-                '});',
-                '',
-                'git add . && git commit -m "ready"',
-                'git push origin main',
-                '',
-                '.hero { display: flex; }',
-                '.btn:hover { transform: translateY(-2px); }'
-            ];
-
-            let i = 0;
-            let charIndex = 0;
-            let current = '';
-            let typeTimer = null;
-
-            function type() {
-                if (i >= lines.length) {
-                    i = 0; charIndex = 0; current = '';
-                    el.textContent = '';
-                    typeTimer = setTimeout(type, 1500);
-                    return;
-                }
-
-                const line = lines[i];
-                if (charIndex < line.length) {
-                    current += line[charIndex];
-                    el.textContent = current;
-                    charIndex++;
-                    typeTimer = setTimeout(type, 30 + Math.random() * 40);
-                } else {
-                    current += '\n';
-                    el.textContent = current;
-                    i++;
-                    charIndex = 0;
-                    typeTimer = setTimeout(type, 200);
-                }
-            }
-            type();
-
-            document.addEventListener('visibilitychange', function() {
-                if (document.hidden) {
-                    if (typeTimer) { clearTimeout(typeTimer); typeTimer = null; }
-                } else if (!typeTimer) {
-                    typeTimer = setTimeout(type, 200);
-                }
-            });
-        })();
-
-        (function() {
-            const text = "Делаю простые и понятные сайты: лендинги, визитки, сайты для малого бизнеса. Дизайн в Figma, аккуратный код, запуск за несколько дней. Открыт к сотрудничеству.";
-            const typewriterElement = document.getElementById('typewriter');
-            const cursor = document.getElementById('cursor');
-            if (!typewriterElement || !cursor) return;
-
-            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            if (reduceMotion) {
-                typewriterElement.textContent = text;
-                cursor.classList.add('done');
-                return;
-            }
-
-            let i = 0;
-            function typeWriter() {
-                if (i < text.length) {
-                    typewriterElement.textContent += text.charAt(i);
-                    i++;
-                    setTimeout(typeWriter, 40);
-                } else {
-                    cursor.classList.add('done');
-                }
-            }
-            setTimeout(typeWriter, 1000);
-        })();
-
-        (function() {
-            const statusText = document.getElementById('statusText');
-            if (!statusText) return;
-
-            const months = ['января','февраля','марта','апреля','мая','июня',
-                            'июля','августа','сентября','октября','ноября','декабря'];
-            const now = new Date();
-            const label = `${months[now.getMonth()]} ${now.getFullYear()}`;
-            statusText.textContent = `Свободен для 2 проектов · ${label}`;
-        })();
-
-        (function() {
-            const btn = document.getElementById('toggleReviewsBtn');
-            const reviewsSection = document.getElementById('reviewsSection');
-            if (!btn || !reviewsSection) return;
-
-            btn.addEventListener('click', function() {
-                const isHidden = reviewsSection.hasAttribute('hidden');
-                if (isHidden) {
-                    reviewsSection.removeAttribute('hidden');
-                    loadReviews();
-                } else {
-                    reviewsSection.setAttribute('hidden', '');
-                }
-                btn.setAttribute('aria-expanded', String(isHidden));
-                btn.textContent = isHidden ? 'Скрыть отзывы' : 'Показать отзывы клиентов';
-            });
-        })();
-
-        let reviewsLoaded = false;
-        function loadReviews() {
-            if (reviewsLoaded) return;
-            reviewsLoaded = true;
-
-            const grid = document.getElementById('reviewsGrid');
-            if (!grid) return;
-
-            fetch('./reviews.json')
-                .then(response => {
-                    if (!response.ok) throw new Error('HTTP ' + response.status);
-                    return response.json();
-                })
-                .then(data => {
-                    const approved = Array.isArray(data)
-                        ? data.filter(r => r && r.approved === true)
-                        : [];
-
-                    if (approved.length === 0) {
-                        grid.innerHTML = '<div class="reviews-empty">Пока нет опубликованных отзывов. Станьте первым!</div>';
-                        return;
-                    }
-
-                    grid.innerHTML = approved.map(r => renderReview(r)).join('');
-                })
-                .catch(err => {
-                    console.error('Ошибка загрузки отзывов:', err);
-                    grid.innerHTML = '<div class="reviews-empty">Не удалось загрузить отзывы. Попробуйте обновить страницу.</div>';
-                });
-        }
-
-        function escapeHtml(str) {
-            return String(str)
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;')
-                .replace(/"/g, '&quot;')
-                .replace(/'/g, '&#39;');
-        }
-
-        function formatDate(iso) {
-            const d = new Date(iso);
-            if (isNaN(d.getTime())) return '';
-            const months = ['января','февраля','марта','апреля','мая','июня',
-                            'июля','августа','сентября','октября','ноября','декабря'];
-            return `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`;
-        }
-
-        function renderReview(r) {
-            const name = escapeHtml(r.name || 'Аноним');
-            const company = r.company ? escapeHtml(r.company) : '';
-            const text = escapeHtml(r.text || '');
-            const date = r.date ? formatDate(r.date) : '';
-            const rating = Math.max(1, Math.min(5, parseInt(r.rating, 10) || 5));
-            const stars = '★'.repeat(rating) + '☆'.repeat(5 - rating);
-            const initial = escapeHtml((r.name || 'А').trim().charAt(0).toUpperCase());
-
-            return `
-                <div class="review-card">
-                    <div class="review-stars" aria-label="Оценка: ${rating} из 5">${stars}</div>
-                    <p class="review-text">"${text}"</p>
-                    <div class="review-author">
-                        <div class="review-avatar" aria-hidden="true">${initial}</div>
-                        <div class="review-info">
-                            <h4>${name}</h4>
-                            <p>${company}${company && date ? ' · ' : ''}${date}</p>
-                        </div>
-                    </div>
-                </div>
-            `;
-        }
-
-        (function() {
-            const reviewForm = document.getElementById('reviewForm');
-            const reviewMsg = document.getElementById('reviewMsg');
-            const submitBtn = document.getElementById('reviewSubmitBtn');
-            const consent = document.getElementById('reviewConsent');
-            const sentAtField = document.getElementById('sentAtField');
-            if (!reviewForm) return;
-
-            if (consent && submitBtn) {
-                consent.addEventListener('change', function() {
-                    submitBtn.disabled = !consent.checked;
-                });
-            }
-
-            function showMsg(text, type) {
-                reviewMsg.textContent = text;
-                reviewMsg.className = 'form-msg ' + type;
-                reviewMsg.style.display = 'block';
-            }
-
-            reviewForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-
-                const name = reviewForm.querySelector('[name="name"]').value.trim();
-                const email = reviewForm.querySelector('[name="email"]').value.trim();
-                const message = reviewForm.querySelector('[name="message"]').value.trim();
-
-                if (name.length < 2) {
-                    showMsg('Пожалуйста, укажите имя (минимум 2 символа).', 'error');
-                    return;
-                }
-                if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-                    showMsg('Пожалуйста, укажите корректный email.', 'error');
-                    return;
-                }
-                if (message.length < 10) {
-                    showMsg('Отзыв слишком короткий (минимум 10 символов).', 'error');
-                    return;
-                }
-                if (!consent || !consent.checked) {
-                    showMsg('Необходимо согласие на обработку персональных данных.', 'error');
-                    return;
-                }
-
-                if (sentAtField) {
-                    sentAtField.value = new Date().toISOString();
-                }
-
-                submitBtn.disabled = true;
-                submitBtn.textContent = 'Отправка...';
-
-                const formData = new FormData(reviewForm);
-                const controller = new AbortController();
-                const timeoutId = setTimeout(() => controller.abort(), 10000);
-
-                fetch(reviewForm.action, {
-                    method: 'POST',
-                    body: formData,
-                    headers: { 'Accept': 'application/json' },
-                    signal: controller.signal
-                }).then(response => {
-                    if (response.ok) {
-                        reviewForm.reset();
-                        submitBtn.disabled = true;
-                        showMsg('Спасибо! Ваш отзыв отправлен и появится на сайте после проверки.', 'success');
-                        setTimeout(() => { reviewMsg.style.display = 'none'; }, 6000);
-                    } else {
-                        throw new Error('Server error');
-                    }
-                }).catch((err) => {
-                    if (err.name === 'AbortError') {
-                        showMsg('Превышено время ожидания. Попробуйте ещё раз.', 'error');
-                    } else {
-                        showMsg('Ошибка отправки. Проверьте соединение и попробуйте ещё раз.', 'error');
-                    }
-                }).finally(() => {
-                    clearTimeout(timeoutId);
-                    if (consent && consent.checked) submitBtn.disabled = false;
-                    submitBtn.textContent = 'Отправить отзыв';
-                });
-            });
-        })();
-    </script>
+    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Сменить тему">
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="icon-sun" aria-hidden="true">☀️</span>
+    </button>
+
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div id="code-bg" aria-hidden="true"></div>
+
+    <div class="container">
+
+        <header class="hero reveal">
+            <img src="logo.jpg" alt="Логотип S G Studio" class="my-logo" width="260" height="260" loading="eager" decoding="async">
+            <div class="studio-name">S G STUDIO</div>
+            <h1>Глазков Семён — сайты для малого бизнеса и экспертов</h1>
+
+            <div class="status-badge" id="statusBadge">
+                <div class="status-dot" aria-hidden="true"></div>
+                <span id="statusText">Свободен для 2 проектов</span>
+            </div>
+
+            <p class="bio">
+                <span id="typewriter" aria-live="polite"></span><span class="cursor" id="cursor" aria-hidden="true"></span>
+                <noscript>
+                    <span style="color:var(--text-muted);">Делаю простые и понятные сайты: лендинги, визитки, сайты для малого бизнеса. Аккуратный код, запуск за несколько дней. Открыт к сотрудничеству.</span>
+                </noscript>
+            </p>
+
+            <nav class="contacts" id="contacts-section" aria-label="Контакты">
+                <a href="https://t.me/semxxix" class="btn btn-tg" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://wa.me/79151044380" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="mailto:semen.glazkov.2013@gmail.com" class="btn btn-mail">Email</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- СЕКЦИЯ ЦЕНЫ -->
+            <section class="section reveal" aria-labelledby="pricing-title">
+                <h2 id="pricing-title">Услуги и цены</h2>
+                <div class="pricing-grid">
+                   
+                    <!-- Карточка 1 -->
+                    <div class="pricing-card">
+                        <h3>Сайт-визитка</h3>
+                        <div class="price">от 2 500 ₽</div>
+                        <p class="price-desc">Идеально для экспертов и фрилансеров</p>
+                        <ul class="price-features">
+                            <li>1 страница (одноэкранник)</li>
+                            <li>Адаптив под телефоны</li>
+                            <li>Кнопки соцсетей и связи</li>
+                            <li>Срок: 1–2 дня</li>
+                        </ul>
+                        <a href="https://wa.me/79151044380?text=Здравствуйте!%20Хочу%20заказать%20Сайт-визитку" class="btn btn-wa" target="_blank" rel="noopener">Заказать</a>
+                    </div>
+
+                    <!-- Карточка 2 (Выделенная) -->
+                    <div class="pricing-card popular">
+                        <div class="popular-badge">Хит продаж</div>
+                        <h3>Лендинг</h3>
+                        <div class="price">от 3 000 ₽</div>
+                        <p class="price-desc">Для продажи услуг или товаров</p>
+                        <ul class="price-features">
+                            <li>5–6 логических блоков</li>
+                            <li>Уникальный дизайн</li>
+                            <li>Форма сбора заявок</li>
+                            <li>Базовые анимации</li>
+                            <li>Срок: 3–5 дней</li>
+                        </ul>
+                        <a href="https://wa.me/79151044380?text=Здравствуйте!%20Хочу%20заказать%20Лендинг" class="btn btn-wa" target="_blank" rel="noopener">Заказать</a>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="pricing-card">
+                        <h3>Доработка</h3>
+                        <div class="price">от 1 000 ₽</div>
+                        <p class="price-desc">Верстка по вашему макету</p>
+                        <ul class="price-features">
+                            <li>Верстка по макету</li>
+                            <li>Исправление ошибок</li>
+                            <li>Ускорение загрузки</li>
+                            <li>Срок: по объему</li>
+                        </ul>
+                        <a href="https://wa.me/79151044380?text=Здравствуйте!%20Нужна%20доработка%20сайта" class="btn btn-wa" target="_blank" rel="noopener">Обсудить</a>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="section reveal" aria-labelledby="steps-title">
+                <h2 id="steps-title">Как я работаю</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-number" aria-hidden="true">01</div>
+                        <h3>Обсуждение</h3>
+                        <p>Слушаю ваши идеи, анализирую конкурентов и формирую техническое задание.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number" aria-hidden="true">02</div>
+                        <h3>Макет</h3>
+                        <p>Рисую дизайн. Вы видите, как будет выглядеть сайт, еще до начала кодинга.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number" aria-hidden="true">03</div>
+                        <h3>Разработка</h3>
+                        <p>Пишу аккуратный код и адаптирую сайт под мобильные устройства.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number" aria-hidden="true">04</div>
+                        <h3>Запуск</h3>
+                        <p>Выкладываю сайт в интернет, подключаю домен и передаю вам все доступы.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- СЕКЦИЯ ПОЧЕМУ Я -->
+            <section class="section reveal" aria-labelledby="why-me-title">
+                <h2 id="why-me-title">Почему я</h2>
+                <div class="why-me-list">
+                    <div class="why-me-item">
+                        <div class="why-me-icon">⚡</div>
+                        <div class="why-me-text">
+                            <h3>Быстро отвечаю</h3>
+                            <p>На связи в Telegram и WhatsApp. Отвечаю на сообщения в течение 15–30 минут, а не через сутки.</p>
+                        </div>
+                    </div>
+                    <div class="why-me-item">
+                        <div class="why-me-icon">🚀</div>
+                        <div class="why-me-text">
+                            <h3>Сайт за 1–3 дня</h3>
+                            <p>Не тяну сроки. Визитку делаю за 1-2 дня, лендинг — за 3-5 дней. Вы получаете сайт точно в срок.</p>
+                        </div>
+                    </div>
+                    <div class="why-me-item">
+                        <div class="why-me-icon">🎨</div>
+                        <div class="why-me-text">
+                            <h3>Показываю макет</h3>
+                            <p>Рисую дизайн до того, как написать первую строчку кода. Вы видите, как будет выглядеть сайт.</p>
+                        </div>
+                    </div>
+                    <div class="why-me-item">
+                        <div class="why-me-icon">📱</div>
+                        <div class="why-me-text">
+                            <h3>Удобно с телефона</h3>
+                            <p>Сайт будет идеально смотреться на любых экранах: от больших мониторов до смартфонов. Все элементы будут на своих местах.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- СЕКЦИЯ FAQ -->
+            <section class="section reveal" aria-labelledby="faq-title">
+                <h2 id="faq-title">Частые вопросы</h2>
+                <div class="faq-list">
+                   
+                    <details class="faq-item">
+                        <summary>Что нужно, чтобы начать работу?</summary>
+                        <div class="faq-answer">
+                            <p>Всё очень просто. Вам нужно написать мне в Telegram или WhatsApp и описать вашу задачу. Если есть примеры сайтов, которые вам нравятся — покажите их. Этого достаточно, чтобы я приступил к работе.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Сколько времени занимает разработка?</summary>
+                        <div class="faq-answer">
+                            <p>Сайт-визитка делается за 1–2 дня. Лендинг — за 3–5 дней (в зависимости от сложности). Точные сроки я называю после обсуждения задачи.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Как проходит оплата?</summary>
+                        <div class="faq-answer">
+                            <p>Стандартная схема: 50% предоплата для старта работы, и 50% после того, как вы посмотрите и одобрите готовый результат. Никаких скрытых платежей.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>А если мне не понравится дизайн?</summary>
+                        <div class="faq-answer">
+                            <p>Перед написанием кода я рисую макет. Мы с вами его обсуждаем, и я вношу правки до тех пор, пока он вам полностью не понравится. Только после этого начинается разработка.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Вы делаете сайты с нуля?</summary>
+                        <div class="faq-answer">
+                            <p>Да, я пишу весь код вручную (HTML, CSS, JavaScript). Это значит, что сайт будет легким, быстрым и без «мусора» от конструкторов.</p>
+                        </div>
+                    </details>
+
+                </div>
+            </section>
+
+            <section class="section reveal" aria-labelledby="directions-title">
+                <h2 id="directions-title">Направления разработки</h2>
+                <div class="list-grid">
+                    <div class="list-item"><h3>Лендинги</h3><p>Одностраничные сайты для продажи услуг.</p></div>
+                    <div class="list-item"><h3>Сайты-визитки</h3><p>Красивые презентации для экспертов.</p></div>
+                    <div class="list-item"><h3>Сайты для малого бизнеса</h3><p>Недорого и без лишнего.</p></div>
+                    <div class="list-item"><h3>UI/UX Дизайн</h3><p>Прототипы и макеты.</p></div>
+                </div>
+            </section>
+
+            <section class="section reveal" aria-labelledby="stack-title">
+                <h2 id="stack-title">Стек</h2>
+                <ul class="tech-list">
+                    <li class="tech-item">HTML5</li>
+                    <li class="tech-item">CSS3</li>
+                    <li class="tech-item">JavaScript</li>
+                    <li class="tech-item">Адаптивная верстка</li>
+                    <li class="tech-item">Git</li>
+                </ul>
+            </section>
+
+            <section class="section reveal" aria-labelledby="reviews-toggle-title">
+                <h2 id="reviews-toggle-title" style="position:absolute;left:-9999px;">Отзывы клиентов</h2>
+                <button id="toggleReviewsBtn" class="btn show-reviews-btn"
+                        aria-expanded="false" aria-controls="reviewsSection">
+                    Показать отзывы клиентов
+                </button>
+            </section>
+
+            <section id="reviewsSection" class="reviews-section reveal" aria-labelledby="reviews-title" hidden>
+                <h2 id="reviews-title">Отзывы</h2>
+
+                <div id="reviewsGrid" class="reviews-grid" aria-live="polite">
+                    <div class="reviews-loading">Загрузка отзывов…</div>
+                </div>
+
+                <div class="review-form-container">
+                    <h3 style="font-size: 20px; color: var(--text); margin-bottom: 15px; text-align: center;">Оставить отзыв</h3>
+                    <p style="color: var(--text-dim); font-size: 14px; margin-bottom: 15px; text-align: center;">
+                        Отзыв уйдёт мне на почту. После проверки я опубликую его на сайте в течение 1–2 дней.
+                    </p>
+
+                    <div id="reviewMsg" class="form-msg" role="status" aria-live="polite"></div>
+
+                    <form class="review-form" id="reviewForm" action="https://formspree.io/f/xppraewg" method="POST" novalidate>
+                        <label for="reviewName" style="position:absolute;left:-9999px;">Ваше имя</label>
+                        <input type="text" id="reviewName" name="name" placeholder="Ваше имя" required minlength="2" maxlength="50" autocomplete="name">
+
+                        <label for="reviewEmail" style="position:absolute;left:-9999px;">Email для связи</label>
+                        <input type="email" id="reviewEmail" name="email" placeholder="Email для связи (не публикуется)" required maxlength="100" autocomplete="email">
+
+                        <label for="reviewMessage" style="position:absolute;left:-9999px;">Текст отзыва</label>
+                        <textarea id="reviewMessage" name="message" placeholder="Текст вашего отзыва (до 500 символов)..." required minlength="10" maxlength="500"></textarea>
+
+                        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <input type="hidden" name="_subject" value="Новый отзыв с визитки!">
+                        <input type="hidden" name="sent_at" id="sentAtField" value="">
+
+                        <div class="consent-row">
+                            <input type="checkbox" id="reviewConsent" name="consent" value="yes" required>
+                            <label for="reviewConsent">
+                                Согласен на обработку персональных данных для публикации отзыва.
+                                <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-submit-review" id="reviewSubmitBtn" disabled>Отправить отзыв</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+    </div>
+
+    <script>
+        (function() {
+            const STORAGE_KEY = 'sg-theme';
+            const root = document.documentElement;
+            const toggle = document.getElementById('themeToggle');
+
+            function applyTheme(theme) {
+                root.setAttribute('data-theme', theme);
+                if (toggle) toggle.setAttribute('aria-pressed', String(theme === 'light'));
+            }
+
+            let saved = null;
+            try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+
+            if (saved === 'light' || saved === 'dark') {
+                applyTheme(saved);
+            } else {
+                const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+                applyTheme(prefersLight ? 'light' : 'dark');
+            }
+
+            if (toggle) {
+                toggle.addEventListener('click', function() {
+                    const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+                    const next = current === 'light' ? 'dark' : 'light';
+                    applyTheme(next);
+                    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
+                });
+            }
+        })();
+
+        (function() {
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const elements = document.querySelectorAll('.reveal');
+
+            if (reduceMotion || !('IntersectionObserver' in window)) {
+                elements.forEach(el => el.classList.add('visible'));
+                return;
+            }
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+            elements.forEach(el => observer.observe(el));
+        })();
+
+        (function() {
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const isMobile = window.matchMedia('(max-width: 768px)').matches;
+            if (reduceMotion || isMobile) return;
+
+            const canvas = document.getElementById('bg-canvas');
+            if (canvas) {
+                const ctx = canvas.getContext('2d');
+                let w, h, columns, drops;
+                const chars = '01{}<>/;=()[]const let function return if else'.split('');
+                const fontSize = 16;
+                let rafId = null;
+                let running = true;
+                let lastTime = 0;
+                const frameInterval = 60;
+
+                function resize() {
+                    w = canvas.width = window.innerWidth;
+                    h = canvas.height = window.innerHeight;
+                    columns = Math.floor(w / fontSize);
+                    drops = Array(columns).fill(1);
+                }
+                resize();
+                window.addEventListener('resize', resize);
+
+                function draw() {
+                    if (!running) return;
+                    const now = performance.now();
+                    if (now - lastTime >= frameInterval) {
+                        lastTime = now;
+                        ctx.fillStyle = 'rgba(5, 5, 5, 0.08)';
+                        ctx.fillRect(0, 0, w, h);
+                        ctx.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#38bdf8';
+                        ctx.font = fontSize + 'px monospace';
+
+                        for (let i = 0; i < drops.length; i++) {
+                            const char = chars[Math.floor(Math.random() * chars.length)];
+                            ctx.fillText(char, i * fontSize, drops[i] * fontSize);
+                            if (drops[i] * fontSize > h && Math.random() > 0.975) {
+                                drops[i] = 0;
+                            }
+                            drops[i]++;
+                        }
+                    }
+                    rafId = requestAnimationFrame(draw);
+                }
+                rafId = requestAnimationFrame(draw);
+
+                document.addEventListener('visibilitychange', function() {
+                    if (document.hidden) {
+                        running = false;
+                        if (rafId) cancelAnimationFrame(rafId);
+                    } else {
+                        running = true;
+                        lastTime = 0;
+                        rafId = requestAnimationFrame(draw);
+                    }
+                });
+            }
+
+            const el = document.getElementById('code-bg');
+            if (!el) return;
+
+            const lines = [
+                'const studio = "S G Studio";',
+                'function makeSite(client) {',
+                '  const design = createDesign(client.idea);',
+                '  const code = html + css + js;',
+                '  return launch(design, code);',
+                '}',
+                '',
+                '// лендинг за 3 дня',
+                'app.get("/", (req, res) => {',
+                '  res.render("index", { title: "S G" });',
+                '});',
+                '',
+                'git add . && git commit -m "ready"',
+                'git push origin main',
+                '',
+                '.hero { display: flex; }',
+                '.btn:hover { transform: translateY(-2px); }'
+            ];
+
+            let i = 0;
+            let charIndex = 0;
+            let current = '';
+            let typeTimer = null;
+
+            function type() {
+                if (i >= lines.length) {
+                    i = 0; charIndex = 0; current = '';
+                    el.textContent = '';
+                    typeTimer = setTimeout(type, 1500);
+                    return;
+                }
+
+                const line = lines[i];
+                if (charIndex < line.length) {
+                    current += line[charIndex];
+                    el.textContent = current;
+                    charIndex++;
+                    typeTimer = setTimeout(type, 30 + Math.random() * 40);
+                } else {
+                    current += '\n';
+                    el.textContent = current;
+                    i++;
+                    charIndex = 0;
+                    typeTimer = setTimeout(type, 200);
+                }
+            }
+            type();
+
+            document.addEventListener('visibilitychange', function() {
+                if (document.hidden) {
+                    if (typeTimer) { clearTimeout(typeTimer); typeTimer = null; }
+                } else if (!typeTimer) {
+                    typeTimer = setTimeout(type, 200);
+                }
+            });
+        })();
+
+        (function() {
+            const text = "Делаю простые и понятные сайты: лендинги, визитки, сайты для малого бизнеса. Аккуратный код, запуск за несколько дней. Открыт к сотрудничеству.";
+            const typewriterElement = document.getElementById('typewriter');
+            const cursor = document.getElementById('cursor');
+            if (!typewriterElement || !cursor) return;
+
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reduceMotion) {
+                typewriterElement.textContent = text;
+                cursor.classList.add('done');
+                return;
+            }
+
+            let i = 0;
+            function typeWriter() {
+                if (i < text.length) {
+                    typewriterElement.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, 40);
+                } else {
+                    cursor.classList.add('done');
+                }
+            }
+            setTimeout(typeWriter, 1000);
+        })();
+
+        (function() {
+            const statusText = document.getElementById('statusText');
+            if (!statusText) return;
+
+            const months = ['января','февраля','марта','апреля','мая','июня',
+                            'июля','августа','сентября','октября','ноября','декабря'];
+            const now = new Date();
+            const label = `${months[now.getMonth()]} ${now.getFullYear()}`;
+            statusText.textContent = `Свободен для 2 проектов · ${label}`;
+        })();
+
+        (function() {
+            const btn = document.getElementById('toggleReviewsBtn');
+            const reviewsSection = document.getElementById('reviewsSection');
+            if (!btn || !reviewsSection) return;
+
+            btn.addEventListener('click', function() {
+                const isHidden = reviewsSection.hasAttribute('hidden');
+                if (isHidden) {
+                    reviewsSection.removeAttribute('hidden');
+                    loadReviews();
+                } else {
+                    reviewsSection.setAttribute('hidden', '');
+                }
+                btn.setAttribute('aria-expanded', String(isHidden));
+                btn.textContent = isHidden ? 'Скрыть отзывы' : 'Показать отзывы клиентов';
+            });
+        })();
+
+        let reviewsLoaded = false;
+        function loadReviews() {
+            if (reviewsLoaded) return;
+            reviewsLoaded = true;
+
+            const grid = document.getElementById('reviewsGrid');
+            if (!grid) return;
+
+            fetch('./reviews.json')
+                .then(response => {
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return response.json();
+                })
+                .then(data => {
+                    const approved = Array.isArray(data)
+                        ? data.filter(r => r && r.approved === true)
+                        : [];
+
+                    if (approved.length === 0) {
+                        grid.innerHTML = '<div class="reviews-empty">Пока нет опубликованных отзывов. Станьте первым!</div>';
+                        return;
+                    }
+
+                    grid.innerHTML = approved.map(r => renderReview(r)).join('');
+                })
+                .catch(err => {
+                    console.error('Ошибка загрузки отзывов:', err);
+                    grid.innerHTML = '<div class="reviews-empty">Не удалось загрузить отзывы. Попробуйте обновить страницу.</div>';
+                });
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function formatDate(iso) {
+            const d = new Date(iso);
+            if (isNaN(d.getTime())) return '';
+            const months = ['января','февраля','марта','апреля','мая','июня',
+                            'июля','августа','сентября','октября','ноября','декабря'];
+            return `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`;
+        }
+
+        function renderReview(r) {
+            const name = escapeHtml(r.name || 'Аноним');
+            const company = r.company ? escapeHtml(r.company) : '';
+            const text = escapeHtml(r.text || '');
+            const date = r.date ? formatDate(r.date) : '';
+            const rating = Math.max(1, Math.min(5, parseInt(r.rating, 10) || 5));
+            const stars = '★'.repeat(rating) + '☆'.repeat(5 - rating);
+            const initial = escapeHtml((r.name || 'А').trim().charAt(0).toUpperCase());
+
+            return `
+                <div class="review-card">
+                    <div class="review-stars" aria-label="Оценка: ${rating} из 5">${stars}</div>
+                    <p class="review-text">"${text}"</p>
+                    <div class="review-author">
+                        <div class="review-avatar" aria-hidden="true">${initial}</div>
+                        <div class="review-info">
+                            <h4>${name}</h4>
+                            <p>${company}${company && date ? ' · ' : ''}${date}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        (function() {
+            const reviewForm = document.getElementById('reviewForm');
+            const reviewMsg = document.getElementById('reviewMsg');
+            const submitBtn = document.getElementById('reviewSubmitBtn');
+            const consent = document.getElementById('reviewConsent');
+            const sentAtField = document.getElementById('sentAtField');
+            if (!reviewForm) return;
+
+            if (consent && submitBtn) {
+                consent.addEventListener('change', function() {
+                    submitBtn.disabled = !consent.checked;
+                });
+            }
+
+            function showMsg(text, type) {
+                reviewMsg.textContent = text;
+                reviewMsg.className = 'form-msg ' + type;
+                reviewMsg.style.display = 'block';
+            }
+
+            reviewForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const name = reviewForm.querySelector('[name="name"]').value.trim();
+                const email = reviewForm.querySelector('[name="email"]').value.trim();
+                const message = reviewForm.querySelector('[name="message"]').value.trim();
+
+                if (name.length < 2) {
+                    showMsg('Пожалуйста, укажите имя (минимум 2 символа).', 'error');
+                    return;
+                }
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    showMsg('Пожалуйста, укажите корректный email.', 'error');
+                    return;
+                }
+                if (message.length < 10) {
+                    showMsg('Отзыв слишком короткий (минимум 10 символов).', 'error');
+                    return;
+                }
+                if (!consent || !consent.checked) {
+                    showMsg('Необходимо согласие на обработку персональных данных.', 'error');
+                    return;
+                }
+
+                if (sentAtField) {
+                    sentAtField.value = new Date().toISOString();
+                }
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Отправка...';
+
+                const formData = new FormData(reviewForm);
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 10000);
+
+                fetch(reviewForm.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' },
+                    signal: controller.signal
+                }).then(response => {
+                    if (response.ok) {
+                        reviewForm.reset();
+                        submitBtn.disabled = true;
+                        showMsg('Спасибо! Ваш отзыв отправлен и появится на сайте после проверки.', 'success');
+                        setTimeout(() => { reviewMsg.style.display = 'none'; }, 6000);
+                    } else {
+                        throw new Error('Server error');
+                    }
+                }).catch((err) => {
+                    if (err.name === 'AbortError') {
+                        showMsg('Превышено время ожидания. Попробуйте ещё раз.', 'error');
+                    } else {
+                        showMsg('Ошибка отправки. Проверьте соединение и попробуйте ещё раз.', 'error');
+                    }
+                }).finally(() => {
+                    clearTimeout(timeoutId);
+                    if (consent && consent.checked) submitBtn.disabled = false;
+                    submitBtn.textContent = 'Отправить отзыв';
+                });
+            });
+        })();
+    </script>
 </body>
 </html>
